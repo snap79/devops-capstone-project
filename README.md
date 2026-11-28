@@ -1,3 +1,33 @@
+# IBM DevOps Capstone — Customer Accounts Microservice
+
+A coursework-based **Customer Accounts Microservice** for an e-commerce scenario, developed in the context of the IBM DevOps capstone.
+
+> **Provenance:** The repository began from an IBM Skills Network course template. The starter instructions and original course context remain documented below. This overview does not claim that every course objective or deployment stage has been independently verified.
+
+## Technology and repository map
+
+| Area | Evidence in this repository |
+| --- | --- |
+| Application | [`service/`](service/) — Python/Flask microservice and API code |
+| Automated testing | [`tests/`](tests/) — test files |
+| CI | [`.github/`](.github/) — workflow definitions |
+| Containerization | [`Dockerfile`](Dockerfile) |
+| Deployment assets | [`deploy/`](deploy/) and [`tekton/`](tekton/) |
+| Development commands | [`Makefile`](Makefile), [`bin/`](bin/) |
+| Dependencies | [`requirements.txt`](requirements.txt), [`setup.cfg`](setup.cfg) |
+
+The existence of workflows and tests is not equivalent to proof that a current deployment or every CI check passes. Consult GitHub Actions runs and the code for the actual state.
+
+## Purpose
+
+This project is part of my practical DevOps learning: connecting service implementation with tests, automation, container builds, and deployment workflows.
+
+## Original course instructions
+
+The original IBM Skills Network README follows to preserve the template's provenance and setup instructions.
+
+---
+
 # devops-capstone-project
 
 ![Build Status](https://github.com/snap79/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
